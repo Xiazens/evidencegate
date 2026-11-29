@@ -1,0 +1,73 @@
+{
+  "source": "doc-001.txt",
+  "sha256": "1787ae4fb22f8d88c3de3e980a9b68c53b492f6b21eeb473619f58cd822b2a88",
+  "status": "review_required",
+  "flags": [
+    {
+      "kind": "multiple_deadline_candidates_do_not_resolve_automatically"
+    }
+  ],
+  "excerpts": [
+    {
+      "line": 1,
+      "text": "The workshop examines methods for measuring electrical noise."
+    },
+    {
+      "line": 2,
+      "text": "Deadline November 30."
+    },
+    {
+      "line": 3,
+      "text": "Deadline December 2."
+    },
+    {
+      "line": 4,
+      "text": "The study uses a calibrated instrument for the measurements."
+    }
+  ],
+  "deadline_candidates": [
+    {
+      "line": 2,
+      "text": "Deadline November 30."
+    },
+    {
+      "line": 3,
+      "text": "Deadline December 2."
+    }
+  ],
+  "evidence_units": [
+    {
+      "line_start": 1,
+      "line_end": 4,
+      "text": "The workshop examines methods for measuring electrical noise."
+    },
+    {
+      "line_start": 1,
+      "line_end": 4,
+      "text": "The study uses a calibrated instrument for the measurements."
+    }
+  ],
+  "selected_evidence": [
+    {
+      "line_start": 1,
+      "line_end": 4,
+      "text": "The workshop examines methods for measuring electrical noise.",
+      "id": 0,
+      "category": "context",
+      "margin": 2.765,
+      "known_features": 5
+    },
+    {
+      "line_start": 1,
+      "line_end": 4,
+      "text": "The study uses a calibrated instrument for the measurements.",
+      "id": 1,
+      "category": "method",
+      "margin": 1.294,
+      "known_features": 13
+    }
+  ],
+  "model": "multinomial_nb_v1",
+  "verified_facts": false,
+  "decision_reason": "source_flags"
+}

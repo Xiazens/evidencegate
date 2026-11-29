@@ -1,0 +1,18 @@
+test_deadlines_not_classified (test_v3.EvidenceTests.test_deadlines_not_classified) ... ok
+test_end_to_end_batch (test_v3.EvidenceTests.test_end_to_end_batch) ... ok
+test_hidden_not_model_input (test_v3.EvidenceTests.test_hidden_not_model_input) ... ok
+test_insufficient_coverage_review_only (test_v3.EvidenceTests.test_insufficient_coverage_review_only) ... ok
+test_model_fitted (test_v3.EvidenceTests.test_model_fitted) ... ok
+test_multiline_marker_exclusion (test_v3.EvidenceTests.test_multiline_marker_exclusion) ... ok
+test_no_overwrite (test_v3.EvidenceTests.test_no_overwrite) ... ok
+test_oov_abstains (test_v3.EvidenceTests.test_oov_abstains) ... ok
+test_oversize_rejected_without_partial_hash (test_v3.EvidenceTests.test_oversize_rejected_without_partial_hash) ... ok
+test_stop_before_commit (test_v3.EvidenceTests.test_stop_before_commit) ... ok
+test_symlink_rejected (test_v3.EvidenceTests.test_symlink_rejected) ... ok
+test_synthetic_development_eval (test_v3.EvidenceTests.test_synthetic_development_eval) ... ok
+test_wrap_and_decimal (test_v3.EvidenceTests.test_wrap_and_decimal) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 6.057s
+
+OK

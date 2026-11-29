@@ -1,0 +1,13 @@
+{"step": "trigger", "utc": "2026-11-29T08:48:46.393276+00:00", "model": "multinomial_nb_v1", "training_digest": "166ea322f933d5f780dff34359b021c33e17758c65fcaf5f3696a7e3ccf16480", "training_examples": 80, "network_calls": 0}
+{"step": "read", "utc": "2026-11-29T08:48:46.393997+00:00", "id": "doc-000"}
+{"step": "classify", "utc": "2026-11-29T08:48:46.395002+00:00", "id": "doc-000", "excerpts": 6, "selected_ids": [1, 2, 3, 4], "flags": 0}
+{"step": "file", "utc": "2026-11-29T08:48:46.396900+00:00", "id": "doc-000", "status": "reading_candidate", "report": "doc-000.json", "sha256": "387af85f4b7914c0d5f90f982dfdf56156c53e17c599a14b1f5cd2299186c7b7"}
+{"step": "read", "utc": "2026-11-29T08:48:46.396969+00:00", "id": "doc-001"}
+{"step": "classify", "utc": "2026-11-29T08:48:46.397335+00:00", "id": "doc-001", "excerpts": 2, "selected_ids": [0, 1], "flags": 1}
+{"step": "file", "utc": "2026-11-29T08:48:46.398482+00:00", "id": "doc-001", "status": "review_required", "report": "doc-001.json", "sha256": "1787ae4fb22f8d88c3de3e980a9b68c53b492f6b21eeb473619f58cd822b2a88"}
+{"step": "read", "utc": "2026-11-29T08:48:46.398549+00:00", "id": "doc-002"}
+{"step": "deduplicate", "utc": "2026-11-29T08:48:46.398656+00:00", "id": "doc-002", "same_as": "doc-000"}
+{"step": "read", "utc": "2026-11-29T08:48:46.398688+00:00", "id": "doc-003"}
+{"step": "classify", "utc": "2026-11-29T08:48:46.399011+00:00", "id": "doc-003", "excerpts": 0, "selected_ids": [], "flags": 1}
+{"step": "file", "utc": "2026-11-29T08:48:46.400177+00:00", "id": "doc-003", "status": "review_required", "report": "doc-003.json", "sha256": "90cbae523b6d6400ffe62d5614ea59d0b42635b7f41976dde2443e4a82b0345c"}
+{"step": "finish", "utc": "2026-11-29T08:48:46.401375+00:00", "reading_candidate": 1, "review_required": 2, "duplicate": 1, "rejected_input": 0, "brief": "reading-brief.json", "network_calls": 0}

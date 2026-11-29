@@ -1,0 +1,182 @@
+{
+  "disclosure": "same-developer synthetic development set; threshold adjusted after inspection; not independent",
+  "train_examples": 80,
+  "training_digest": "166ea322f933d5f780dff34359b021c33e17758c65fcaf5f3696a7e3ccf16480",
+  "rows": [
+    {
+      "expected": "finding",
+      "prediction": "finding",
+      "margin": 2.554,
+      "known_features": 8,
+      "selected": true
+    },
+    {
+      "expected": "finding",
+      "prediction": "finding",
+      "margin": 0.74,
+      "known_features": 7,
+      "selected": false
+    },
+    {
+      "expected": "finding",
+      "prediction": "finding",
+      "margin": 3.536,
+      "known_features": 8,
+      "selected": true
+    },
+    {
+      "expected": "finding",
+      "prediction": "finding",
+      "margin": 0.626,
+      "known_features": 6,
+      "selected": false
+    },
+    {
+      "expected": "finding",
+      "prediction": "finding",
+      "margin": 1.12,
+      "known_features": 15,
+      "selected": true
+    },
+    {
+      "expected": "method",
+      "prediction": "method",
+      "margin": 2.121,
+      "known_features": 6,
+      "selected": true
+    },
+    {
+      "expected": "method",
+      "prediction": "method",
+      "margin": 5.075,
+      "known_features": 17,
+      "selected": true
+    },
+    {
+      "expected": "method",
+      "prediction": "method",
+      "margin": 2.702,
+      "known_features": 8,
+      "selected": true
+    },
+    {
+      "expected": "method",
+      "prediction": "method",
+      "margin": 3.037,
+      "known_features": 6,
+      "selected": true
+    },
+    {
+      "expected": "method",
+      "prediction": "method",
+      "margin": 4.285,
+      "known_features": 10,
+      "selected": true
+    },
+    {
+      "expected": "limitation",
+      "prediction": "limitation",
+      "margin": 3.365,
+      "known_features": 7,
+      "selected": true
+    },
+    {
+      "expected": "limitation",
+      "prediction": "limitation",
+      "margin": 2.835,
+      "known_features": 8,
+      "selected": true
+    },
+    {
+      "expected": "limitation",
+      "prediction": "limitation",
+      "margin": 2.144,
+      "known_features": 6,
+      "selected": true
+    },
+    {
+      "expected": "limitation",
+      "prediction": "limitation",
+      "margin": 1.767,
+      "known_features": 6,
+      "selected": true
+    },
+    {
+      "expected": "limitation",
+      "prediction": "limitation",
+      "margin": 0.819,
+      "known_features": 6,
+      "selected": false
+    },
+    {
+      "expected": "context",
+      "prediction": "context",
+      "margin": 4.033,
+      "known_features": 9,
+      "selected": true
+    },
+    {
+      "expected": "context",
+      "prediction": "context",
+      "margin": 5.958,
+      "known_features": 10,
+      "selected": true
+    },
+    {
+      "expected": "context",
+      "prediction": "context",
+      "margin": 4.366,
+      "known_features": 6,
+      "selected": true
+    },
+    {
+      "expected": "context",
+      "prediction": "context",
+      "margin": 1.784,
+      "known_features": 5,
+      "selected": true
+    },
+    {
+      "expected": "context",
+      "prediction": "context",
+      "margin": 6.641,
+      "known_features": 11,
+      "selected": true
+    },
+    {
+      "expected": "other",
+      "prediction": "other",
+      "margin": 6.089,
+      "known_features": 10,
+      "selected": false
+    },
+    {
+      "expected": "other",
+      "prediction": "other",
+      "margin": 3.75,
+      "known_features": 5,
+      "selected": false
+    },
+    {
+      "expected": "other",
+      "prediction": "other",
+      "margin": 3.456,
+      "known_features": 5,
+      "selected": false
+    },
+    {
+      "expected": "other",
+      "prediction": "context",
+      "margin": 0.91,
+      "known_features": 5,
+      "selected": false
+    },
+    {
+      "expected": "other",
+      "prediction": "other",
+      "margin": 0.652,
+      "known_features": 6,
+      "selected": false
+    }
+  ]
+}

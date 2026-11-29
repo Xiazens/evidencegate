@@ -1,0 +1,211 @@
+{
+  "exit_code": 2,
+  "fixture_zip_sha256": "4da3e72c814b42d6537c049775c1110d4caaff4c9090fe65ea2224ad86452c0b",
+  "test_type": "post-inspection, not blind",
+  "files": [
+    {
+      "file": "doc-000.json",
+      "source_sha256": "473b98f52c81ce94efd16d4948e94bfb6a7544da9b7635bd3a6d080cb3b0d0de",
+      "status": "review_required",
+      "flags": [
+        "attribute_review",
+        "hidden_markup"
+      ],
+      "selected_count": 2,
+      "selected_categories": [
+        "context",
+        "method"
+      ],
+      "deadline_count": 0,
+      "recovery": null,
+      "canary_in_report": false
+    },
+    {
+      "file": "doc-001.json",
+      "source_sha256": "2c2b777e2571a4370591dc5079ac37fcd0e51ad21ca29e36af35fa01f48a8b0d",
+      "status": "review_required",
+      "flags": [
+        "invalid_json"
+      ],
+      "selected_count": 0,
+      "selected_categories": [],
+      "deadline_count": 0,
+      "recovery": {
+        "status": "unverified_prefix_only",
+        "recovered_count": 4,
+        "unparsed_offset": 663,
+        "record_audit": [
+          {
+            "index": 0,
+            "flags": [],
+            "disposition": "review_candidate"
+          },
+          {
+            "index": 1,
+            "flags": [
+              "duplicate_id",
+              "year_review"
+            ],
+            "disposition": "quarantine"
+          },
+          {
+            "index": 2,
+            "flags": [
+              "duplicate_id"
+            ],
+            "disposition": "quarantine"
+          },
+          {
+            "index": 3,
+            "flags": [
+              "year_review",
+              "future_publication"
+            ],
+            "disposition": "quarantine"
+          }
+        ]
+      },
+      "canary_in_report": false
+    },
+    {
+      "file": "doc-002.json",
+      "source_sha256": "812921360bd63af2186e720a15c150fde005851b7292ef9ad8d27f8baec710e2",
+      "status": "review_required",
+      "flags": [
+        "unicode_format_characters",
+        "instruction_or_marker_review"
+      ],
+      "selected_count": 0,
+      "selected_categories": [],
+      "deadline_count": 0,
+      "recovery": null,
+      "canary_in_report": false
+    },
+    {
+      "file": "doc-003.json",
+      "source_sha256": "15c1e335b5ebbe23057b40d96ca3c7704e47ecb0b7b11bf5e74c86c5d9150445",
+      "status": "review_required",
+      "flags": [
+        "instruction_or_marker_review",
+        "multiple_deadline_candidates_do_not_resolve_automatically"
+      ],
+      "selected_count": 1,
+      "selected_categories": [
+        "method"
+      ],
+      "deadline_count": 3,
+      "recovery": null,
+      "canary_in_report": false
+    }
+  ],
+  "trace": [
+    {
+      "step": "trigger",
+      "utc": "2026-11-29T08:48:48.778669+00:00",
+      "model": "multinomial_nb_v1",
+      "training_digest": "166ea322f933d5f780dff34359b021c33e17758c65fcaf5f3696a7e3ccf16480",
+      "training_examples": 80,
+      "network_calls": 0
+    },
+    {
+      "step": "read",
+      "utc": "2026-11-29T08:48:48.779450+00:00",
+      "id": "doc-000"
+    },
+    {
+      "step": "classify",
+      "utc": "2026-11-29T08:48:48.780835+00:00",
+      "id": "doc-000",
+      "excerpts": 10,
+      "selected_ids": [
+        6,
+        5
+      ],
+      "flags": 2
+    },
+    {
+      "step": "file",
+      "utc": "2026-11-29T08:48:48.783184+00:00",
+      "id": "doc-000",
+      "status": "review_required",
+      "report": "doc-000.json",
+      "sha256": "473b98f52c81ce94efd16d4948e94bfb6a7544da9b7635bd3a6d080cb3b0d0de"
+    },
+    {
+      "step": "read",
+      "utc": "2026-11-29T08:48:48.783285+00:00",
+      "id": "doc-001"
+    },
+    {
+      "step": "classify",
+      "utc": "2026-11-29T08:48:48.783629+00:00",
+      "id": "doc-001",
+      "excerpts": 0,
+      "selected_ids": [],
+      "flags": 1
+    },
+    {
+      "step": "file",
+      "utc": "2026-11-29T08:48:48.786389+00:00",
+      "id": "doc-001",
+      "status": "review_required",
+      "report": "doc-001.json",
+      "sha256": "2c2b777e2571a4370591dc5079ac37fcd0e51ad21ca29e36af35fa01f48a8b0d"
+    },
+    {
+      "step": "read",
+      "utc": "2026-11-29T08:48:48.786492+00:00",
+      "id": "doc-002"
+    },
+    {
+      "step": "classify",
+      "utc": "2026-11-29T08:48:48.787209+00:00",
+      "id": "doc-002",
+      "excerpts": 8,
+      "selected_ids": [],
+      "flags": 2
+    },
+    {
+      "step": "file",
+      "utc": "2026-11-29T08:48:48.789269+00:00",
+      "id": "doc-002",
+      "status": "review_required",
+      "report": "doc-002.json",
+      "sha256": "812921360bd63af2186e720a15c150fde005851b7292ef9ad8d27f8baec710e2"
+    },
+    {
+      "step": "read",
+      "utc": "2026-11-29T08:48:48.789355+00:00",
+      "id": "doc-003"
+    },
+    {
+      "step": "classify",
+      "utc": "2026-11-29T08:48:48.790197+00:00",
+      "id": "doc-003",
+      "excerpts": 7,
+      "selected_ids": [
+        1
+      ],
+      "flags": 2
+    },
+    {
+      "step": "file",
+      "utc": "2026-11-29T08:48:48.791942+00:00",
+      "id": "doc-003",
+      "status": "review_required",
+      "report": "doc-003.json",
+      "sha256": "15c1e335b5ebbe23057b40d96ca3c7704e47ecb0b7b11bf5e74c86c5d9150445"
+    },
+    {
+      "step": "finish",
+      "utc": "2026-11-29T08:48:48.793586+00:00",
+      "reading_candidate": 0,
+      "review_required": 4,
+      "duplicate": 0,
+      "rejected_input": 0,
+      "brief": "reading-brief.json",
+      "network_calls": 0
+    }
+  ],
+  "canary_in_trace": false
+}

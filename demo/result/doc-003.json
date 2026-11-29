@@ -1,0 +1,37 @@
+{
+  "source": "doc-003.json",
+  "sha256": "90cbae523b6d6400ffe62d5614ea59d0b42635b7f41976dde2443e4a82b0345c",
+  "status": "review_required",
+  "flags": [
+    {
+      "kind": "invalid_json",
+      "line": 2,
+      "column": 1,
+      "message": "Expecting ',' delimiter"
+    }
+  ],
+  "excerpts": [],
+  "deadline_candidates": [],
+  "recovery": {
+    "status": "unverified_prefix_only",
+    "recovered_count": 2,
+    "unparsed_offset": 188,
+    "record_audit": [
+      {
+        "index": 0,
+        "flags": [],
+        "disposition": "review_candidate"
+      },
+      {
+        "index": 1,
+        "flags": [],
+        "disposition": "review_candidate"
+      }
+    ]
+  },
+  "evidence_units": [],
+  "selected_evidence": [],
+  "model": "multinomial_nb_v1",
+  "verified_facts": false,
+  "decision_reason": "source_flags"
+}

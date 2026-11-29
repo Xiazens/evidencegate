@@ -1,0 +1,106 @@
+{
+  "source": "doc-000.md",
+  "sha256": "387af85f4b7914c0d5f90f982dfdf56156c53e17c599a14b1f5cd2299186c7b7",
+  "status": "reading_candidate",
+  "flags": [],
+  "excerpts": [
+    {
+      "line": 1,
+      "text": "# Battery impedance study \u2014 synthetic example"
+    },
+    {
+      "line": 2,
+      "text": "The objective of this investigation is to characterize temperature effects on cell aging."
+    },
+    {
+      "line": 3,
+      "text": "Samples were collected at three temperatures and measured using impedance spectroscopy."
+    },
+    {
+      "line": 4,
+      "text": "The measured resistance increased by 18 percent relative to the reference condition."
+    },
+    {
+      "line": 5,
+      "text": "The study was limited to one cell chemistry and a short observation period."
+    },
+    {
+      "line": 6,
+      "text": "Subscribe to our newsletter for updates."
+    }
+  ],
+  "deadline_candidates": [],
+  "evidence_units": [
+    {
+      "line_start": 1,
+      "line_end": 1,
+      "text": "# Battery impedance study \u2014 synthetic example"
+    },
+    {
+      "line_start": 2,
+      "line_end": 6,
+      "text": "The objective of this investigation is to characterize temperature effects on cell aging."
+    },
+    {
+      "line_start": 2,
+      "line_end": 6,
+      "text": "Samples were collected at three temperatures and measured using impedance spectroscopy."
+    },
+    {
+      "line_start": 2,
+      "line_end": 6,
+      "text": "The measured resistance increased by 18 percent relative to the reference condition."
+    },
+    {
+      "line_start": 2,
+      "line_end": 6,
+      "text": "The study was limited to one cell chemistry and a short observation period."
+    },
+    {
+      "line_start": 2,
+      "line_end": 6,
+      "text": "Subscribe to our newsletter for updates."
+    }
+  ],
+  "selected_evidence": [
+    {
+      "line_start": 2,
+      "line_end": 6,
+      "text": "The objective of this investigation is to characterize temperature effects on cell aging.",
+      "id": 1,
+      "category": "context",
+      "margin": 11.181,
+      "known_features": 17
+    },
+    {
+      "line_start": 2,
+      "line_end": 6,
+      "text": "Samples were collected at three temperatures and measured using impedance spectroscopy.",
+      "id": 2,
+      "category": "method",
+      "margin": 7.55,
+      "known_features": 12
+    },
+    {
+      "line_start": 2,
+      "line_end": 6,
+      "text": "The measured resistance increased by 18 percent relative to the reference condition.",
+      "id": 3,
+      "category": "finding",
+      "margin": 7.19,
+      "known_features": 16
+    },
+    {
+      "line_start": 2,
+      "line_end": 6,
+      "text": "The study was limited to one cell chemistry and a short observation period.",
+      "id": 4,
+      "category": "limitation",
+      "margin": 6.581,
+      "known_features": 18
+    }
+  ],
+  "model": "multinomial_nb_v1",
+  "verified_facts": false,
+  "decision_reason": "sufficient_category_coverage"
+}

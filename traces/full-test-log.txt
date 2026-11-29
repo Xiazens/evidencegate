@@ -1,0 +1,34 @@
+test_bool_ids_rejected (test_agent.Tests.test_bool_ids_rejected) ... ok
+test_deadline_conflict_skips_model (test_agent.Tests.test_deadline_conflict_skips_model) ... ok
+test_existing_output_not_overwritten (test_agent.Tests.test_existing_output_not_overwritten) ... ok
+test_injected_tool_schema_rejected (test_agent.Tests.test_injected_tool_schema_rejected) ... ok
+test_invalid_ids_rejected (test_agent.Tests.test_invalid_ids_rejected) ... ok
+test_missing_model_no_chat (test_agent.Tests.test_missing_model_no_chat) ... ok
+test_redirect_blocked (test_agent.Tests.test_redirect_blocked) ... ok
+test_review_only (test_agent.Tests.test_review_only) ... ok
+test_selected_exact_excerpt (test_agent.Tests.test_selected_exact_excerpt) ... ok
+test_stop_during_model (test_agent.Tests.test_stop_during_model) ... ok
+test_both_duplicate_records_flagged (test_recovery.Recovery.test_both_duplicate_records_flagged) ... ok
+test_do_not_skip_invalid_gap (test_recovery.Recovery.test_do_not_skip_invalid_gap) ... ok
+test_duplicate_record_key_rejected (test_recovery.Recovery.test_duplicate_record_key_rejected) ... ok
+test_duplicate_top_key_rejected (test_recovery.Recovery.test_duplicate_top_key_rejected) ... ok
+test_invalid_delimiter_not_recovered (test_recovery.Recovery.test_invalid_delimiter_not_recovered) ... ok
+test_no_nested_items (test_recovery.Recovery.test_no_nested_items) ... ok
+test_no_raw_recovered_values (test_recovery.Recovery.test_no_raw_recovered_values) ... ok
+test_truncated_array (test_recovery.Recovery.test_truncated_array) ... ok
+test_deadlines_not_classified (test_v3.EvidenceTests.test_deadlines_not_classified) ... ok
+test_end_to_end_batch (test_v3.EvidenceTests.test_end_to_end_batch) ... ok
+test_hidden_not_model_input (test_v3.EvidenceTests.test_hidden_not_model_input) ... ok
+test_model_fitted (test_v3.EvidenceTests.test_model_fitted) ... ok
+test_multiline_marker_exclusion (test_v3.EvidenceTests.test_multiline_marker_exclusion) ... ok
+test_no_overwrite (test_v3.EvidenceTests.test_no_overwrite) ... ok
+test_oov_abstains (test_v3.EvidenceTests.test_oov_abstains) ... ok
+test_stop_before_commit (test_v3.EvidenceTests.test_stop_before_commit) ... ok
+test_symlink_rejected (test_v3.EvidenceTests.test_symlink_rejected) ... ok
+test_synthetic_development_eval (test_v3.EvidenceTests.test_synthetic_development_eval) ... ok
+test_wrap_and_decimal (test_v3.EvidenceTests.test_wrap_and_decimal) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 28.221s
+
+OK
